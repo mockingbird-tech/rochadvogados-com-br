@@ -1,0 +1,73 @@
+---
+interface Props {
+  whatsappHref: string;
+}
+
+const { whatsappHref } = Astro.props;
+---
+
+<section id="top" class="relative overflow-hidden">
+  <div class="mx-auto max-w-7xl px-6 pt-14 pb-24 md:px-10 md:pt-24 md:pb-40">
+    <div class="relative">
+      <div class="hidden md:absolute md:right-0 md:top-1 md:block md:text-right">
+        <p class="font-mono text-[11px] uppercase tracking-[0.18em] text-muted">
+          Edição<br />2026 / I
+        </p>
+        <p class="font-display mt-3 text-[64px] font-bold leading-none tracking-tight text-ink/12">
+          R
+        </p>
+      </div>
+
+      <div class="md:max-w-[calc(100%-7rem)] lg:max-w-[calc(100%-9rem)]">
+        <p class="eyebrow reveal flex flex-wrap items-center gap-x-2 gap-y-1" data-stagger="0">
+          <span>Rocha Advogados</span>
+          <span aria-hidden="true" class="text-ink/30">·</span>
+          <span>Goiânia, Goiás</span>
+          <span aria-hidden="true" class="text-ink/30">·</span>
+          <span>OAB-GO</span>
+        </p>
+
+        <h1
+          class="display reveal mt-6 text-[32px] leading-[1.04] sm:text-[44px] md:mt-8 md:text-[60px] lg:text-[76px] xl:text-[88px]"
+          data-stagger="1"
+          style="overflow-wrap: break-word; text-wrap: balance;"
+        >
+          Advocacia séria<br />
+          em Goiânia, no Brasil,<br />
+          no <span class="text-accent">exterior</span>.
+        </h1>
+
+        <p class="reveal mt-8 max-w-2xl text-pretty text-base text-ink/80 sm:text-lg md:mt-9 md:text-xl" data-stagger="2">
+          Mais de 10 anos defendendo pessoas físicas, empresas e servidores públicos.
+          Mais de 5 mil processos. R$ 10 milhões recebidos para nossos clientes.
+        </p>
+
+        <div class="reveal mt-10 flex flex-col items-stretch gap-4 sm:flex-row sm:flex-wrap sm:items-center" data-stagger="3">
+          <a
+            href={whatsappHref}
+            target="_blank"
+            rel="noopener"
+            class="group inline-flex items-center justify-center gap-3 bg-accent px-6 py-4 text-base font-medium text-primary-fg transition-colors hover:bg-accent-deep sm:px-7"
+          >
+            <span class="live-dot inline-block h-2 w-2 shrink-0 rounded-full bg-primary-fg/90"></span>
+            <span class="whitespace-nowrap">Fale com Rafael no WhatsApp</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" class="shrink-0 transition-transform group-hover:translate-x-1">
+              <path d="M3 8h10m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+            </svg>
+          </a>
+
+          <a
+            href="#areas"
+            class="inline-flex items-center justify-center gap-2 px-2 py-2 text-base font-medium text-ink underline decoration-ink/20 underline-offset-[6px] transition-colors hover:text-accent hover:decoration-accent sm:justify-start"
+          >
+            Ver áreas de atuação
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="rule"></div>
+</section>
+

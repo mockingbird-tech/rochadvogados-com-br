@@ -1,0 +1,79 @@
+---
+const groups = [
+  {
+    label: "Pessoa Física",
+    areas: [
+      "Direito de Família",
+      "Direito Civil",
+      "Direito Penal",
+      "Direito do Consumidor",
+      "Direito Imobiliário",
+      "Direito Previdenciário",
+      "Direito Tributário",
+    ],
+  },
+  {
+    label: "Pessoa Jurídica",
+    areas: [
+      "Direito Comercial",
+      "Direito do Trabalho",
+      "Direito Administrativo",
+      "Direito Intelectual",
+      "Penal Empresarial",
+      "Recuperação de Crédito",
+      "Direito Agrário",
+    ],
+  },
+  {
+    label: "Internacional",
+    areas: ["Assessoria Consular", "Passaporte"],
+  },
+];
+---
+
+<section id="areas" class="bg-surface">
+  <div class="mx-auto max-w-7xl px-6 py-24 md:px-10 md:py-32">
+    <div class="grid grid-cols-12 gap-6 md:gap-10">
+      <div class="col-span-12 md:col-span-4">
+        <p class="eyebrow">Áreas de atuação</p>
+        <h2 class="display mt-5 text-4xl md:text-5xl">
+          Dezesseis áreas.<br />
+          <span class="text-accent">Uma promessa:</span><br />
+          falar a sua língua.
+        </h2>
+        <p class="mt-6 max-w-md text-ink/70">
+          Da audiência de família ao recurso administrativo, da recuperação de crédito
+          à assessoria consular, a Rocha cobre o espectro do dia a dia jurídico do
+          brasileiro, dentro e fora do país.
+        </p>
+      </div>
+
+      <div class="col-span-12 md:col-span-8">
+        <div class="space-y-10 md:space-y-12">
+          {groups.map((g) => (
+            <div>
+              <div class="flex items-baseline justify-between border-b border-rule pb-3">
+                <p class="font-display text-base font-semibold tracking-tight text-ink">
+                  {g.label}
+                </p>
+                <p class="font-mono text-[12px] text-muted tabular-nums">
+                  {String(g.areas.length).padStart(2, "0")} áreas
+                </p>
+              </div>
+              <ul class="mt-5 flex flex-wrap gap-x-6 gap-y-3 text-[17px] md:text-[19px]">
+                {g.areas.map((a, idx) => (
+                  <li class="flex items-baseline gap-2 text-ink/85 transition-colors hover:text-accent">
+                    <span aria-hidden="true" class="text-accent">·</span>
+                    {a}
+                    {idx < g.areas.length - 1 ? null : null}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="rule"></div>
+</section>

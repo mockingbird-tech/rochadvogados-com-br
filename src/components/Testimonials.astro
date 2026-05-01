@@ -1,0 +1,67 @@
+---
+const reviews = [
+  {
+    quote:
+      "Equipe qualificada, no atendimento, e na resoluçoes dos problemas. Recomendo, devido o profissionalismo desenvolvido por toda a sua equipe.",
+    author: "Isaias Rufino",
+    context: "Cliente Pessoa Física",
+  },
+  {
+    quote:
+      "Rocha Advogados é um escritório excelente, profissionais acima da média, atendimento extremamente profissional.",
+    author: "Stanley Macedo",
+    context: "Cliente Pessoa Jurídica",
+  },
+  {
+    quote:
+      "Competencia com profissionalismo do advogado Rafael e equipe.",
+    author: "Divina Duarte",
+    context: "Cliente Pessoa Física",
+  },
+  {
+    quote:
+      "Trabalho de excelência qualidade, total transparência e atendimento de primeira.",
+    author: "Renan Lopes Nepomuceno",
+    context: "Cliente Pessoa Jurídica",
+  },
+];
+---
+
+<section id="testimonials" class="bg-surface">
+  <div class="mx-auto max-w-7xl px-6 pt-24 pb-12 md:px-10 md:pt-32 md:pb-16">
+    <div class="grid grid-cols-12 gap-6 md:gap-10">
+      <div class="col-span-12 md:col-span-4">
+        <p class="eyebrow">O que dizem</p>
+        <h2 class="display mt-5 text-4xl md:text-5xl">
+          Clientes reais,<br />
+          <span class="text-ink/55">depoimentos verificados.</span>
+        </h2>
+        <p class="mt-6 max-w-md text-ink/70">
+          Reproduzimos as avaliações como elas chegaram, sem maquiar texto. A voz
+          do cliente é mais valiosa que a edição do redator.
+        </p>
+      </div>
+
+      <div class="col-span-12 md:col-span-8">
+        <ul class="-mt-2">
+          {reviews.map((r, idx) => (
+            <li class="border-t border-rule py-9 last:border-b md:py-11">
+              <div class="flex items-baseline justify-between gap-4">
+                <span class="font-mono text-[13px] text-muted tabular-nums">{String(idx + 1).padStart(2, "0")}</span>
+                <span class="font-mono text-[11px] uppercase tracking-[0.18em] text-muted">★★★★★</span>
+              </div>
+              <blockquote class="font-display mt-5 text-2xl leading-snug tracking-tight text-ink md:text-[28px]">
+                "{r.quote}"
+              </blockquote>
+              <p class="mt-5 text-[15px] text-muted">
+                <span class="text-ink">{r.author}</span>
+                <span class="mx-2 text-ink/30">·</span>
+                {r.context}
+              </p>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>

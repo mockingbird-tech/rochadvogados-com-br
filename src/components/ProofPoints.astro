@@ -1,0 +1,86 @@
+---
+const proofs = [
+  {
+    figureLabel: "R$ 10 mi+",
+    figureValue: 10,
+    figurePrefix: "R$ ",
+    figureSuffix: " mi+",
+    figureDuration: 1600,
+    title: "recebidos para nossos clientes",
+    note: "Indenizações, acordos e pagamentos efetivamente liberados nos últimos anos de atuação.",
+  },
+  {
+    figureLabel: "5 mil+",
+    figureValue: 5000,
+    figurePrefix: "",
+    figureSuffix: "+",
+    figureDuration: 1800,
+    figureFormat: "thousand",
+    title: "processos com a nossa assinatura",
+    note: "Processos ajuizados, acompanhados e finalizados pela equipe Rocha Advogados.",
+  },
+  {
+    figureLabel: "10 anos+",
+    figureValue: 10,
+    figurePrefix: "",
+    figureSuffix: " anos+",
+    figureDuration: 1100,
+    title: "defendendo Goiás e o Brasil",
+    note: "Tempo de mercado contínuo do escritório, com sede em Goiânia.",
+  },
+  {
+    figureLabel: "Brasil todo",
+    figureValue: null,
+    figurePrefix: "",
+    figureSuffix: "",
+    title: "atuação em todos os estados",
+    note: "Processos digitais permitem que o escritório atue em qualquer comarca, com correspondentes locais quando necessário.",
+  },
+  {
+    figureLabel: "Exterior",
+    figureValue: null,
+    figurePrefix: "",
+    figureSuffix: "",
+    title: "clientes brasileiros que vivem fora do país",
+    note: "Assessoria consular, passaporte, herança internacional, divórcio com cônjuge no exterior.",
+  },
+];
+---
+
+<section id="proof" class="bg-surface">
+  <div class="mx-auto max-w-7xl px-6 py-24 md:px-10 md:py-32">
+    <div class="grid grid-cols-12 gap-6 md:gap-10">
+      <div class="col-span-12 md:col-span-4">
+        <p class="eyebrow">Nossos números</p>
+        <h2 class="display mt-5 text-4xl md:text-5xl">
+          Os <span class="text-accent">resultados</span> falam pelo escritório.
+        </h2>
+        <p class="mt-6 max-w-md text-pretty text-ink/70">
+          Não acreditamos em promessa. Acreditamos em causa ganha, indenização recebida
+          e cliente que volta para indicar.
+        </p>
+      </div>
+
+      <div class="col-span-12 md:col-span-8">
+        <ul class="-mt-2">
+          {proofs.map((p, idx) => (
+            <li class="proof-row flex flex-col gap-3 border-t border-rule py-7 md:flex-row md:items-baseline md:justify-between md:gap-10 md:py-9 last:border-b">
+              <div class="flex items-baseline gap-5">
+                <span class="font-mono text-[13px] text-muted tabular-nums">{String(idx + 1).padStart(2, "0")}</span>
+                <span class="font-display text-[40px] font-bold leading-none tracking-tight text-accent sm:text-[52px] md:text-[68px] lg:text-[84px]">
+                  {p.figureLabel}
+                </span>
+              </div>
+              <div class="md:max-w-md md:text-right">
+                <p class="font-display text-xl font-semibold text-ink md:text-2xl">{p.title}</p>
+                <p class="mt-2 text-[15px] text-ink/65 md:text-base">{p.note}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="rule"></div>
+</section>
+

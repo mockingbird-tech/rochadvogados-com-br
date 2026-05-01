@@ -1,0 +1,55 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Header from "../components/Header.astro";
+import Hero from "../components/Hero.astro";
+import ProofPoints from "../components/ProofPoints.astro";
+import AudienceSegments from "../components/AudienceSegments.astro";
+import PracticeAreas from "../components/PracticeAreas.astro";
+import Founder from "../components/Founder.astro";
+import Testimonials from "../components/Testimonials.astro";
+import Contact from "../components/Contact.astro";
+import Footer from "../components/Footer.astro";
+
+const whatsappHref = "https://wa.me/5562992347835";
+const whatsappDisplay = "+55 62 99234-7835";
+const phone = "(62) 3210-2885";
+const phoneTel = "+556232102885";
+const email = "contato@rochadvogados.com.br";
+const address =
+  "Avenida D, 419 (Qd G11, Lt 01), 4º andar, Setor Marista, Goiânia, GO, 74150-040";
+const hours = "Segunda a Sexta, 8h às 18h";
+const mapsUrl =
+  "https://www.google.com/maps/search/?api=1&query=Avenida+D%2C+419+Setor+Marista+Goi%C3%A2nia";
+
+const socials = {
+  instagram: "https://www.instagram.com/rochaadvogadosoficial/",
+  facebook: "https://www.facebook.com/rochadvogados.com.br",
+  twitter: "https://twitter.com/rochadvogado",
+  youtube: "https://www.youtube.com/channel/UCpmL9koCdlVJfyt3mVME_sg",
+};
+---
+
+<Layout
+  title="Rocha Advogados, Goiânia · Advocacia para você, sua empresa e o servidor público"
+  description="Mais de 10 anos defendendo pessoas físicas, empresas e servidores públicos em Goiânia, Brasil e exterior. Mais de 5 mil processos. R$ 10 milhões recebidos para nossos clientes."
+>
+  <Header whatsappHref={whatsappHref} />
+  <Hero whatsappHref={whatsappHref} />
+  <ProofPoints />
+  <AudienceSegments />
+  <PracticeAreas />
+  <Founder whatsappHref={whatsappHref} />
+  <Testimonials />
+  <Contact
+    whatsappHref={whatsappHref}
+    whatsappDisplay={whatsappDisplay}
+    email={email}
+    phone={phone}
+    phoneTel={phoneTel}
+    address={address}
+    hours={hours}
+    mapsUrl={mapsUrl}
+    socials={socials}
+  />
+  <Footer />
+</Layout>

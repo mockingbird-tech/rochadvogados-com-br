@@ -1,0 +1,123 @@
+{
+  "domain": "rochadvogados.com.br",
+  "business_name": "Rocha Advogados",
+  "tagline": "Qualidade, Profissionalismo e Pontualidade nos Serviços de Advocacia em Goiânia",
+  "hero_headline": "Rocha Advogados",
+  "hero_subheadline": "Para contratar um advogado, chame no Whatsapp abaixo",
+  "primary_cta": {
+    "label": "Fale via WhatsApp",
+    "href": "https://api.whatsapp.com/send?phone=5562992347835"
+  },
+  "colors": {
+    "primary": "#0A0A14",
+    "accent": "#3457FF",
+    "secondary": "#111236",
+    "muted": "#F4F5F8",
+    "inferred": false,
+    "source": "logo + theme-color meta + repeated hex codes in stylesheet"
+  },
+  "fonts": {
+    "heading": null,
+    "body": null,
+    "note": "Original site uses generic WP/Elementor stack. Build skill is free to choose a serif display + clean sans (e.g. Fraunces / Inter, Playfair / DM Sans)."
+  },
+  "logo_url": "https://rochadvogados.com.br/wp-content/themes/rocha/assets/images/rocha-logo-header.png",
+  "logo_local": {
+    "header": "_context/logo-header.png",
+    "mobile": "_context/logo-mobile.png",
+    "footer": "_context/logo-footer.png",
+    "icon_300": "_context/apple-touch-icon-300.png"
+  },
+  "hero_image_url": null,
+  "favicons": [
+    {
+      "src": "https://rochadvogados.com.br/wp-content/themes/rocha/assets/images/favicon/favicon-16x16.png",
+      "local": "_context/favicon-16.png",
+      "size": "16x16"
+    },
+    {
+      "src": "https://rochadvogados.com.br/wp-content/themes/rocha/assets/images/favicon/favicon-32x32.png",
+      "local": "_context/favicon-32.png",
+      "size": "32x32"
+    },
+    {
+      "src": "https://rochadvogados.com.br/wp-content/themes/rocha/assets/images/favicon/apple-touch-icon-152x152.png",
+      "local": "_context/apple-touch-icon-152.png",
+      "size": "152x152"
+    },
+    {
+      "src": "https://rochadvogados.com.br/wp-content/uploads/2019/01/cropped-Rocha-Advogados-Logo-300x300.png",
+      "local": "_context/apple-touch-icon-300.png",
+      "size": "300x300"
+    }
+  ],
+  "contact": {
+    "phone": "+55 62 3210-2885",
+    "whatsapp": "+5562992347835",
+    "whatsapp_url": "https://api.whatsapp.com/send?phone=5562992347835",
+    "email": "contato@rochadvogados.com.br",
+    "address": "Avenida D, 419 (Qd G11, Lt 01), 4º Andar, Setor Marista, Goiânia / GO, 74150-040",
+    "maps_url": null,
+    "hours": "Segunda à Sexta, 8h às 18h"
+  },
+  "social": {
+    "instagram": "https://www.instagram.com/rochaadvogadosoficial/",
+    "facebook": "https://www.facebook.com/rochadvogados.com.br",
+    "linkedin": null,
+    "twitter": "https://twitter.com/rochadvogado",
+    "youtube": "https://www.youtube.com/channel/UCpmL9koCdlVJfyt3mVME_sg",
+    "tiktok": null
+  },
+  "practice_areas": [
+    "Direito Penal",
+    "Direito do Consumidor",
+    "Direito de Família",
+    "Direito Civil",
+    "Direito Imobiliário",
+    "Direito Administrativo",
+    "Direito Previdenciário",
+    "Direito Comercial",
+    "Direito do Trabalho",
+    "Direito Tributário",
+    "Direito Intelectual",
+    "Direito Agrário",
+    "Penal Empresarial",
+    "Recuperação de Crédito",
+    "Assessoria Consular",
+    "Passaporte"
+  ],
+  "audience_segments": [
+    "Soluções para Pessoa Física",
+    "Soluções para Pessoa Jurídica",
+    "Soluções para Servidor Público"
+  ],
+  "differentials": [
+    "Mais de 10 anos no mercado",
+    "Atuamos em mais de 5 mil processos",
+    "Já recebemos mais de 10 milhões de reais",
+    "Atendemos em todo o Brasil",
+    "Atendemos clientes que residem fora do Brasil"
+  ],
+  "team_members": [
+    { "name": "Rafael Rocha", "role": "Fundador" }
+  ],
+  "testimonials": [
+    {
+      "quote": "Equipe qualificada, no atendimento, e na resoluções dos problemas.",
+      "author": "Isaias Rufino"
+    },
+    {
+      "quote": "Profissionais acima da média, atendimento extremamente profissional.",
+      "author": "Stanley Macedo"
+    },
+    {
+      "quote": "Competencia com profissionalismo do advogado Rafael e equipe.",
+      "author": "Divina Duarte"
+    },
+    {
+      "quote": "Trabalho de excelência qualidade, total transparência e atendimento de primeira.",
+      "author": "Renan Lopes Nepomuceno"
+    }
+  ],
+  "tagline_secondary": "Sua satisfação é nossa missão"
+}

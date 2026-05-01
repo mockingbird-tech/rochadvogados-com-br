@@ -1,0 +1,45 @@
+---
+interface Props {
+  whatsappHref: string;
+}
+
+const { whatsappHref } = Astro.props;
+---
+
+<header class="sticky top-0 z-40 bg-surface/85 backdrop-blur-sm">
+  <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 md:px-10 md:py-5">
+    <a href="#top" class="flex items-center gap-3 text-ink" aria-label="Rocha Advogados, ir para o topo">
+      <img
+        src="/rocha-wordmark.png"
+        alt="Rocha Advogados"
+        width="160"
+        height="40"
+        class="h-8 w-auto md:h-9"
+        loading="eager"
+      />
+    </a>
+
+    <nav class="hidden items-center gap-9 text-[15px] text-ink/70 md:flex">
+      <a href="#segments" class="transition-colors hover:text-ink">Para quem atendemos</a>
+      <a href="#proof" class="transition-colors hover:text-ink">Resultados</a>
+      <a href="#areas" class="transition-colors hover:text-ink">Áreas</a>
+      <a href="#founder" class="transition-colors hover:text-ink">Rafael Rocha</a>
+      <a href="#contact" class="transition-colors hover:text-ink">Contato</a>
+    </nav>
+
+    <a
+      href={whatsappHref}
+      target="_blank"
+      rel="noopener"
+      class="inline-flex shrink-0 items-center gap-2 bg-accent px-3 py-2.5 text-sm font-medium text-primary-fg transition-colors hover:bg-accent-deep sm:px-4 md:px-5"
+      aria-label="Falar com Rafael Rocha no WhatsApp"
+    >
+      <span class="hidden sm:inline">WhatsApp</span>
+      <span class="sm:hidden">Falar</span>
+      <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true" class="shrink-0">
+        <path d="M3 8h10m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+      </svg>
+    </a>
+  </div>
+  <div class="rule"></div>
+</header>
